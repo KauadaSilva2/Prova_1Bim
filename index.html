@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bizu">
+<table class="Formulario">
+    <form>
+        <h3>Adicione o gasto</h3>
+        <input type="text" name="" id="nome" placeholder="ex: 'Almoço'">
+        <input type="valores" placeholder="Categoria">
+        <p>Adicione o valor</p>
+        <input type="number" name="" id="valor" placeholder="ex: 25.50" min="0">
+        
+        <button type="button" id="adicionar" onclick="salvarUser()">Adicionar</button>
+        
+    </form>
+ </table>
+
+
+    <div class="container">
+        <table id="tabela">
+            <tr>
+                <th>Gasto</th>
+                <th>Categoria</th>
+                <th>Valor</th>
+            </tr>
+        </table>
+    </div>
+</div>
+
+
+
+    <script src="main.js"></script>
+</body>
+</html>

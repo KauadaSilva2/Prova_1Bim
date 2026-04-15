@@ -1,0 +1,54 @@
+h3{
+    color: #E0B223;
+}
+
+p{
+    color: #E0B223;
+}
+
+body{
+    background: green;
+}
+
+input{
+    width: 200px;
+    height: 4em;
+    box-shadow: 2px 2px 2px black;
+    border-radius: 6px;
+    margin: 4px;
+
+}
+
+
+
+button{
+    width: 90px;
+    height: 1.9em;
+    box-shadow: 2px 2px 2px black;
+    border-radius: 10px;
+}
+
+#adicionar:hover{
+    background-color: rgb(88, 198, 15);
+}
+
+#adicionar{
+    background-color: rgb(214, 238, 216);
+}
+
+button{
+
+    width: 600px;
+    padding: 20px;
+    bottom: 550px;
+    align-items: center;
+    text-align: center;
+    left: 280px;
+    margin: 20px;
+}
+
+
+#bizu{
+    text-align: center;
+}
+
